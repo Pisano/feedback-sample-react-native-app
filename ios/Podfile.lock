@@ -37,7 +37,7 @@ PODS:
   - hermes-engine (250829098.0.17):
     - hermes-engine/Pre-built (= 250829098.0.17)
   - hermes-engine/Pre-built (250829098.0.17)
-  - Pisano (2.0.0)
+  - Pisano (2.0.1)
   - RCT-Folly (2024.11.18.00):
     - RCT-Folly/Default (= 2024.11.18.00)
     - ReactNativeDependencies
@@ -1642,6 +1642,7 @@ DEPENDENCIES:
   - fmt (from `build/rndeps-facades/fmt`)
   - glog (from `build/rndeps-facades/glog`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
+  - Pisano (from `https://github.com/Pisano/pisano-ios.git`, tag `2.0.1`)
   - RCT-Folly (from `build/rndeps-facades/RCT-Folly`)
   - RCTDeprecation (from `build/rncore-facades/RCTDeprecation`)
   - RCTRequired (from `build/rncore-facades/RCTRequired`)
@@ -1722,10 +1723,6 @@ DEPENDENCIES:
   - SocketRocket (from `build/rndeps-facades/SocketRocket`)
   - Yoga (from `build/rncore-facades/Yoga`)
 
-SPEC REPOS:
-  trunk:
-    - Pisano
-
 EXTERNAL SOURCES:
   boost:
     :path: build/rndeps-facades/boost
@@ -1744,6 +1741,9 @@ EXTERNAL SOURCES:
   hermes-engine:
     :podspec: "../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec"
     :tag: hermes-v250829098.0.17
+  Pisano:
+    :git: https://github.com/Pisano/pisano-ios.git
+    :tag: 2.0.1
   RCT-Folly:
     :path: build/rndeps-facades/RCT-Folly
   RCTDeprecation:
@@ -1901,6 +1901,11 @@ EXTERNAL SOURCES:
   Yoga:
     :path: build/rncore-facades/Yoga
 
+CHECKOUT OPTIONS:
+  Pisano:
+    :git: https://github.com/Pisano/pisano-ios.git
+    :tag: 2.0.1
+
 SPEC CHECKSUMS:
   boost: 8502bfdc46e2804408af2e163049ece181009af4
   DoubleConversion: 501a575c40c0b50c89685762dd3e415e6bb26fb0
@@ -1910,7 +1915,7 @@ SPEC CHECKSUMS:
   fmt: ba0886e864ebb21d14c98b2e12e164b8002f5b93
   glog: 3cf7cb46f743c4bc758ae3e6d9c15bd1b4cfd6d4
   hermes-engine: 63c5db7d529c36335fada6582fd293ae2a105d77
-  Pisano: 3fa7fb64cedd650ab8933322f3169239a330de20
+  Pisano: db21ec513c2dc56e9fccf3098abb81dcde690709
   RCT-Folly: 82921e585c0400eda46fac1068297aa9dfb035e4
   RCTDeprecation: 5cc865306ce4974b7a57ddbc575fd1f3fef41957
   RCTRequired: ea6f2c41f2670961ce9a48a4bf17a190dd53e493
@@ -1990,6 +1995,6 @@ SPEC CHECKSUMS:
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
-PODFILE CHECKSUM: 12750ccc5b5329c2c04e8a6b401d41558d31c7a4
+PODFILE CHECKSUM: 8511a406bae35ab66dd61cd9cab3bd7c3002c526
 
 COCOAPODS: 1.17.0
