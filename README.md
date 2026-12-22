@@ -8,7 +8,12 @@ on iOS and Android. It installs the SDK from npm like a real integration — it 
 not linked to the SDK source.
 
 **SDK version:** `feedback-react-native-sdk` **^1.0.0** (native Pisano 2.0)
-(Android native `co.pisano:feedback:2.0.+`, iOS `Pisano ~> 2.0.0`).
+(Android native `co.pisano:feedback:2.0.+`, iOS `Pisano` **2.0.1**).
+
+iOS: the CocoaPods Trunk became read-only on December 2, 2026 and stops at
+Pisano 2.0.0, so `ios/Podfile` takes native iOS 2.0.1 from its git tag:
+`pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.1'`.
+Add the same line to your own app's Podfile to get 2.0.1.
 
 The full API reference lives in the
 [SDK README](https://github.com/Pisano/feedback-react-native-sdk#readme). This
