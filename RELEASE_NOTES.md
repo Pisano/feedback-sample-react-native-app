@@ -1,5 +1,23 @@
 # Release Notes — feedback-sample-react-native-app
 
+## v1.0.1
+
+Sample app on **feedback-react-native-sdk ^1.0.1**. No app code changes.
+
+- Android: native `co.pisano:feedback` **2.0.4**.
+  - From 2.0.4: boot sends its request when the app comes to the foreground; the
+    health check no longer uses up a turn of the display rate; clearing before
+    boot no longer turns off the display rate and display once until a restart.
+  - From 2.0.3, in bottom sheet surveys: the first taps work while the keyboard
+    is open, the sheet returns to half height after the keyboard closes, and it
+    can be dragged while the keyboard is open. Material Components is 1.12.0;
+    `compileSdk` must be 34 or higher.
+  - From 2.0.2: in a bottom sheet the text field stays above the keyboard.
+  - From 2.0.1: links that leave the survey open in a browser tab with a close
+    button.
+- iOS: native Pisano **2.0.2**, from its git tag in `ios/Podfile`. The health
+  check is `false` when display once blocks the survey, as on Android.
+
 ## v1.0.0 (breaking) — 2026-11-23
 
 Aligned with **feedback-react-native-sdk ^1.0.0** (native Pisano 2.0).
