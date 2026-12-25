@@ -19,7 +19,7 @@ target 'FeedbackSampleReactNativeApp' do
 
   # The CocoaPods Trunk is read-only since December 2, 2026 and stops at
   # Pisano 2.0.0; take later native iOS releases from their git tag.
-  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.1'
+  pod 'Pisano', :git => 'https://github.com/Pisano/pisano-ios.git', :tag => '2.0.2'
 
   use_react_native!(
     :path => config[:reactNativePath],

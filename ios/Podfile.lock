@@ -7,7 +7,7 @@ PODS:
     - ReactNativeDependencies
   - FBLazyVector (0.87.1):
     - React-Core-prebuilt
-  - feedback-react-native-sdk (1.0.0):
+  - feedback-react-native-sdk (1.0.1):
     - hermes-engine
     - Pisano (~> 2.0.0)
     - RCTRequired
@@ -37,7 +37,7 @@ PODS:
   - hermes-engine (250829098.0.17):
     - hermes-engine/Pre-built (= 250829098.0.17)
   - hermes-engine/Pre-built (250829098.0.17)
-  - Pisano (2.0.1)
+  - Pisano (2.0.2)
   - RCT-Folly (2024.11.18.00):
     - RCT-Folly/Default (= 2024.11.18.00)
     - ReactNativeDependencies
@@ -1642,7 +1642,7 @@ DEPENDENCIES:
   - fmt (from `build/rndeps-facades/fmt`)
   - glog (from `build/rndeps-facades/glog`)
   - hermes-engine (from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`)
-  - Pisano (from `https://github.com/Pisano/pisano-ios.git`, tag `2.0.1`)
+  - Pisano (from `https://github.com/Pisano/pisano-ios.git`, tag `2.0.2`)
   - RCT-Folly (from `build/rndeps-facades/RCT-Folly`)
   - RCTDeprecation (from `build/rncore-facades/RCTDeprecation`)
   - RCTRequired (from `build/rncore-facades/RCTRequired`)
@@ -1743,7 +1743,7 @@ EXTERNAL SOURCES:
     :tag: hermes-v250829098.0.17
   Pisano:
     :git: https://github.com/Pisano/pisano-ios.git
-    :tag: 2.0.1
+    :tag: 2.0.2
   RCT-Folly:
     :path: build/rndeps-facades/RCT-Folly
   RCTDeprecation:
@@ -1904,18 +1904,18 @@ EXTERNAL SOURCES:
 CHECKOUT OPTIONS:
   Pisano:
     :git: https://github.com/Pisano/pisano-ios.git
-    :tag: 2.0.1
+    :tag: 2.0.2
 
 SPEC CHECKSUMS:
   boost: 8502bfdc46e2804408af2e163049ece181009af4
   DoubleConversion: 501a575c40c0b50c89685762dd3e415e6bb26fb0
   fast_float: 7c925d1cebf8328d4018d061f49377e9f887e3b4
   FBLazyVector: e08a27053b503eeb756ea4bd75d570d2f2522a1b
-  feedback-react-native-sdk: c5831eca823f714604a6cd0e26058e8b20384f2a
+  feedback-react-native-sdk: e84d12db8a16cee28746ba11086b1d39b9fa8e5c
   fmt: ba0886e864ebb21d14c98b2e12e164b8002f5b93
   glog: 3cf7cb46f743c4bc758ae3e6d9c15bd1b4cfd6d4
   hermes-engine: 63c5db7d529c36335fada6582fd293ae2a105d77
-  Pisano: db21ec513c2dc56e9fccf3098abb81dcde690709
+  Pisano: 7dad01a96096ad1c9153c7b49d364ac4a13b4c96
   RCT-Folly: 82921e585c0400eda46fac1068297aa9dfb035e4
   RCTDeprecation: 5cc865306ce4974b7a57ddbc575fd1f3fef41957
   RCTRequired: ea6f2c41f2670961ce9a48a4bf17a190dd53e493
@@ -1995,6 +1995,6 @@ SPEC CHECKSUMS:
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
-PODFILE CHECKSUM: 8511a406bae35ab66dd61cd9cab3bd7c3002c526
+PODFILE CHECKSUM: d32c3a0132c7991d2d95728b6b6d385a629c2403
 
 COCOAPODS: 1.17.0
